@@ -38,10 +38,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### 🔀 &nbsp;Just merged in EmDash
 
 <!-- prs:start -->
+<code>#5406</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5406">Forbid internal and admin barrel imports via oxlint</a><br />
 <code>#5399</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5399">Extract shared runtime-neutral utilities into @emdash-cms/inter…</a><br />
 <code>#5391</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5391">Decouple build-time virtual module and defer admin locale impor…</a><br />
-<code>#5384</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5384">Enable Finnish in the admin language switcher</a><br />
-<code>#4917</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4917">Drop redundant reads from content saves</a>
+<code>#5384</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5384">Enable Finnish in the admin language switcher</a>
 <!-- prs:end -->
 
 </td>
