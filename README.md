@@ -38,10 +38,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### 🔀 &nbsp;Just merged in EmDash
 
 <!-- prs:start -->
+<code>#5399</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5399">Extract shared runtime-neutral utilities into @emdash-cms/inter…</a><br />
+<code>#5391</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5391">Decouple build-time virtual module and defer admin locale impor…</a><br />
 <code>#5384</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5384">Enable Finnish in the admin language switcher</a><br />
-<code>#4917</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4917">Drop redundant reads from content saves</a><br />
-<code>#5025</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5025">Don't retry coalesced reads after a Durable Object overload</a><br />
-<code>#4587</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4587">Invalidate cached pages from the admin, the CLI and the REST API</a>
+<code>#4917</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4917">Drop redundant reads from content saves</a>
 <!-- prs:end -->
 
 </td>
