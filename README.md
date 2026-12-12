@@ -38,10 +38,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### 🔀 &nbsp;Just merged in EmDash
 
 <!-- prs:start -->
+<code>#5480</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5480">Bump astro to 7.5.0</a><br />
 <code>#5475</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5475">Skip redirect matching and 404 logging for Astro server islands</a><br />
 <code>#5406</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5406">Forbid internal and admin barrel imports via oxlint</a><br />
-<code>#5399</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5399">Extract shared runtime-neutral utilities into @emdash-cms/inter…</a><br />
-<code>#5391</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5391">Decouple build-time virtual module and defer admin locale impor…</a>
+<code>#5399</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5399">Extract shared runtime-neutral utilities into @emdash-cms/inter…</a>
 <!-- prs:end -->
 
 </td>
