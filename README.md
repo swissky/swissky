@@ -26,10 +26,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### ✍️ &nbsp;Latest writing
 
 <!-- blog:start -->
+<code>15 Dec</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-8">EmDash 1.8: Half the Bundle Size, New Cloudflare CLI, Redesigne…</a><br />
+<code>01 Dec</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-7">EmDash 1.7: Google-Docs-Style Editorial Comments, Automatic Web…</a><br />
 <code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-cloudflare-waf">Rejected Before It Costs: Cloudflare WAF Rules for EmDash</a><br />
-<code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-6">EmDash 1.6: Images Cached for a Year, 404s Without Rendering, P…</a><br />
-<code>12 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-5">EmDash 1.5: Real-Time Co-Editing, a Redesigned Block Editor, Na…</a><br />
-<code>10 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-durable-object">Up to ten times faster without a cache: EmDash in a Durable Obj…</a>
+<code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-6">EmDash 1.6: Images Cached for a Year, 404s Without Rendering, P…</a>
 <!-- blog:end -->
 
 </td>
@@ -38,10 +38,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### 🔀 &nbsp;Just merged in EmDash
 
 <!-- prs:start -->
-<code>#5498</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5498">Support cloudflare.config.ts and .cloudflare state for @astrojs…</a><br />
-<code>#4860</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4860">Render SVG media as the original file instead of an /_image src…</a><br />
-<code>#5480</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5480">Bump astro to 7.5.0</a><br />
-<code>#5475</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5475">Skip redirect matching and 404 logging for Astro server islands</a>
+<code>#5418</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5418">Move api-path helpers to @emdash-cms/internal-utils</a><br />
+<code>#5416</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5416">Tree-shake phosphor icons and isolate dynamic fallback</a><br />
+<code>#5496</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5496">Deduplicate emdash/ui runtime modules in Astro builds</a><br />
+<code>#5489</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5489">Ship compact server locale subset and decouple SSR catalog bund…</a>
 <!-- prs:end -->
 
 </td>
