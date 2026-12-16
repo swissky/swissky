@@ -38,10 +38,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### 🔀 &nbsp;Just merged in EmDash
 
 <!-- prs:start -->
+<code>#4765</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/4765">SEO foundation (identity, connected structured data, canonical…</a><br />
 <code>#5543</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5543">Allow nested storage keys in image transforms and media caching</a><br />
 <code>#5418</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5418">Move api-path helpers to @emdash-cms/internal-utils</a><br />
-<code>#5416</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5416">Tree-shake phosphor icons and isolate dynamic fallback</a><br />
-<code>#5496</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5496">Deduplicate emdash/ui runtime modules in Astro builds</a>
+<code>#5416</code>&nbsp; <a href="https://github.com/emdash-cms/emdash/pull/5416">Tree-shake phosphor icons and isolate dynamic fallback</a>
 <!-- prs:end -->
 
 </td>
