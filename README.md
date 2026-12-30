@@ -26,10 +26,10 @@ I've been writing about tech since 2010 and building on **WordPress** for almost
 ### ✍️ &nbsp;Latest writing
 
 <!-- blog:start -->
+<code>30 Dec</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-blood-wasm-durable-object">Can Blood make EmDash faster? I tried rendering my blog in WebA…</a><br />
 <code>15 Dec</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-8">EmDash 1.8: Half the Bundle Size, New Cloudflare CLI, Redesigne…</a><br />
 <code>01 Dec</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-7">EmDash 1.7: Google-Docs-Style Editorial Comments, Automatic Web…</a><br />
-<code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-cloudflare-waf">Rejected Before It Costs: Cloudflare WAF Rules for EmDash</a><br />
-<code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-1-6">EmDash 1.6: Images Cached for a Year, 404s Without Rendering, P…</a>
+<code>23 Nov</code>&nbsp; <a href="https://kevinkyburz.ch/blog/emdash-cloudflare-waf">Rejected Before It Costs: Cloudflare WAF Rules for EmDash</a>
 <!-- blog:end -->
 
 </td>
